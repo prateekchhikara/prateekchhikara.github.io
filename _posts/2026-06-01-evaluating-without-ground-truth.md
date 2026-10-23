@@ -8,6 +8,7 @@ tags:
 - AI engineering
 description: Evaluating LLM outputs through independent, targeted judges when labeled
   answers are unavailable.
+image: /images/writing/media-051.png
 original_url: https://levelup.gitconnected.com/when-theres-no-ground-truth-for-evaluation-f630ba938abf
 canonical_url: https://levelup.gitconnected.com/when-theres-no-ground-truth-for-evaluation-f630ba938abf
 contents:

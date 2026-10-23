@@ -9,6 +9,7 @@ tags:
 - Research
 description: Using knowledge and memory to help agents reason through interactive
   text games.
+image: /images/kcap.webp
 original_url: https://medium.com/data-science/knowledge-enhanced-agents-for-interactive-text-games-359e57da5de3
 canonical_url: https://medium.com/data-science/knowledge-enhanced-agents-for-interactive-text-games-359e57da5de3
 contents:

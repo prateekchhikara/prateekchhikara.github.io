@@ -17,10 +17,16 @@ prose: true
 <ol class="editorial-list writing-list">
   {% for post in site.posts %}
     <li class="writing-row" data-category="{{ post.category }}">
-      <a href="{{ post.url | relative_url }}" class="editorial-row">
-        <div><span class="row-meta">{{ post.category | capitalize }} · {% assign words = post.content | strip_html | number_of_words %}{{ words | divided_by: 200.0 | ceil | at_least: 1 }} min read</span><h2>{{ post.title }}</h2><p>{{ post.description }}</p></div>
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time>
-      </a>
+      <article class="publication-card writing-card">
+        <a href="{{ post.url | relative_url }}" class="publication-image-wrap" aria-label="Read {{ post.title | escape }}">
+          <img src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" class="publication-image" loading="lazy" decoding="async">
+        </a>
+        <div class="publication-content">
+          <div class="publication-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></div>
+          <span class="publication-meta">{{ post.category | capitalize }} · {% assign words = post.content | strip_html | number_of_words %}{{ words | divided_by: 200.0 | ceil | at_least: 1 }} min read · <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%b %-d, %Y' }}</time></span>
+          <div class="publication-excerpt">{{ post.description }}</div>
+        </div>
+      </article>
     </li>
   {% endfor %}
 </ol>

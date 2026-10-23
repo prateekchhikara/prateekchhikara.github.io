@@ -9,6 +9,7 @@ tags:
 - Computer vision
 - Research
 description: Generating recipes from food images with a multimodal framework.
+image: /images/wacv.webp
 original_url: https://medium.com/data-science/revolutionizing-culinary-experiences-with-ai-introducing-fire-food-image-to-recipe-generation-d7b010ee2eb2
 canonical_url: https://medium.com/data-science/revolutionizing-culinary-experiences-with-ai-introducing-fire-food-image-to-recipe-generation-d7b010ee2eb2
 contents:

@@ -8,6 +8,7 @@ tags:
 - Career
 description: More than five years of reading, building, writing, and learning from
   rejection.
+image: /images/reaching_1000_citations.webp
 original_url: https://medium.com/data-science-collective/reaching-1-000-citations-my-research-journey-421fd02d9c98
 canonical_url: https://medium.com/data-science-collective/reaching-1-000-citations-my-research-journey-421fd02d9c98
 contents:

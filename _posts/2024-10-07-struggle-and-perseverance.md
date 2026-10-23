@@ -8,6 +8,7 @@ tags:
 - Life
 description: Reflections on ambition, graduate life, setbacks, and the patience that
   growth requires.
+image: /images/the_path_to_becoming.webp
 original_url: https://medium.com/illumination/the-path-to-becoming-reflections-on-struggle-and-perseverance-5c9802a8f202
 canonical_url: https://medium.com/illumination/the-path-to-becoming-reflections-on-struggle-and-perseverance-5c9802a8f202
 contents:

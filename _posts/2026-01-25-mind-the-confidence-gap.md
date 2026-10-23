@@ -10,6 +10,7 @@ tags:
 - Research
 description: Why language models sound certain when they are wrong, and how structured
   distractors can help.
+image: /images/calibration.webp
 original_url: https://levelup.gitconnected.com/mind-the-confidence-gap-overconfidence-calibration-and-distractor-effects-in-large-language-5628a9a41096
 canonical_url: https://levelup.gitconnected.com/mind-the-confidence-gap-overconfidence-calibration-and-distractor-effects-in-large-language-5628a9a41096
 contents:

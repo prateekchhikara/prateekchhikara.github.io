@@ -8,6 +8,7 @@ tags:
 - Basanti
 description: How an unexpected meeting with a tiny puppy became a story of love and
   responsibility.
+image: /images/basanti_part1.webp
 original_url: https://medium.com/illumination/the-day-basanti-found-me-80b6a0f456b4
 canonical_url: https://medium.com/illumination/the-day-basanti-found-me-80b6a0f456b4
 ---

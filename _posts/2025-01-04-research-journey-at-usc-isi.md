@@ -8,6 +8,7 @@ tags:
 - USC
 description: Text-based agents, multimodal models, and the collaborations that shaped
   my time at ISI.
+image: /images/research_journey.webp
 original_url: https://medium.com/illumination/my-research-journey-at-usc-isi-42555e83b0f7
 canonical_url: https://medium.com/illumination/my-research-journey-at-usc-isi-42555e83b0f7
 contents:

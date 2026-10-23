@@ -203,6 +203,10 @@ pre code { padding: 0; background: none; }
 .filter-btn:hover { color: var(--accent); }
 .writing-list h2 { font-size: 1.4rem; }
 .writing-list .editorial-row { padding: 28px 0; }
+.writing-list > li { border-bottom: 0; }
+.writing-card { margin: 0; }
+.writing-card .publication-image-wrap { display: block; }
+.writing-card .publication-image-wrap:hover { text-decoration: none; }
 /* Long-form articles and margin notes. */
 .article-shell { width: calc(100% - 72px); max-width: var(--content-width); margin: 62px auto 100px; min-width: 0; flex: 1; }
 .back-link { font-size: 16px; color: var(--muted); display: inline-block; margin-bottom: 40px; text-decoration: none; }

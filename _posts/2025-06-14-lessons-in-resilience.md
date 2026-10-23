@@ -7,6 +7,7 @@ tags:
 - Life
 - Basanti
 description: What raising Basanti taught me about resilience, recovery, and determination.
+image: /images/basanti_part2.webp
 original_url: https://medium.com/illumination/lessons-in-resilience-what-basanti-taught-me-ff209a7b05f5
 canonical_url: https://medium.com/illumination/lessons-in-resilience-what-basanti-taught-me-ff209a7b05f5
 contents:
