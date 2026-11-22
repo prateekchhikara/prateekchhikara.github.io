@@ -7,12 +7,15 @@
         {% assign active = false %}
         {% if page.url == link.url %}{% assign active = true %}{% endif %}
         {% if link.url == '/writing/' and page.layout == 'article' %}{% assign active = true %}{% endif %}
-        {% capture nav_link %}<a href="{{ link.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ link.title }}</a>{% endcapture %}
-        {% if link.primary %}
-          {{ nav_link }}
-        {% else %}
+        {% capture nav_link %}
+          <a href="{{ link.url | relative_url }}"{% if link.primary %} class="nav-primary"{% endif %}{% if active %} aria-current="page"{% endif %}>
+            {% if link.mobile_title %}<span class="nav-title-desktop">{{ link.title }}</span><span class="nav-title-mobile">{{ link.mobile_title }}</span>{% else %}{{ link.title }}{% endif %}
+          </a>
+        {% endcapture %}
+        {{ nav_link }}
+        {% unless link.primary %}
           {% assign menu_links = menu_links | append: nav_link %}
-        {% endif %}
+        {% endunless %}
       {% endfor %}
       <details class="more-menu">
         <summary>Menu</summary>

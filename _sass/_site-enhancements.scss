@@ -60,6 +60,7 @@ pre code { padding: 0; background: none; }
 .site-navigation > a { color: var(--muted); text-decoration: none; padding: 8px 0; white-space: nowrap; }
 .site-navigation a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 9px; }
 .site-navigation a:hover { color: var(--accent); }
+.nav-title-mobile, .more-menu { display: none; }
 .more-menu { position: relative; }
 .more-menu summary { display: flex; align-items: center; gap: 8px; min-height: 44px; list-style: none; }
 .more-menu summary::-webkit-details-marker { display: none; }
@@ -294,6 +295,9 @@ div.highlighter-rouge .highlight, figure.highlight .highlight { font-size: 16px;
   .masthead__inner-wrap { padding: 6px 20px; gap: 20px; }
   .site-signature { min-height: 44px; min-width: 44px; }
   .site-navigation { gap: 20px; font-size: 16px; }
+  .site-navigation > a:not(.nav-primary), .nav-title-desktop { display: none; }
+  .nav-title-mobile { display: inline; }
+  .more-menu { display: block; }
 }
 @media (max-width: 480px) {
   .masthead__inner-wrap { padding-inline: clamp(6px, 2vw, 10px); gap: 6px; }
