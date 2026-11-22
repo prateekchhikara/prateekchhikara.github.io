@@ -2,12 +2,19 @@
   <div class="masthead__inner-wrap">
     <a class="site-signature" href="{{ '/' | relative_url }}" aria-label="Prateek Chhikara, home"><span class="signature-mark" aria-hidden="true">pc.</span><span>Prateek Chhikara</span></a>
     <nav class="site-navigation" aria-label="Main navigation">
+      {% assign menu_links = '' %}
       {% for link in site.data.navigation.main %}
         {% assign active = false %}
         {% if page.url == link.url %}{% assign active = true %}{% endif %}
         {% if link.url == '/writing/' and page.layout == 'article' %}{% assign active = true %}{% endif %}
-        <a href="{{ link.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% capture nav_link %}<a href="{{ link.url | relative_url }}"{% if link.url == '/research/' %} class="nav-research"{% endif %}{% if active %} aria-current="page"{% endif %}>{{ link.title }}</a>{% endcapture %}
+        {{ nav_link }}
+        {% unless link.url == '/research/' %}{% assign menu_links = menu_links | append: nav_link %}{% endunless %}
       {% endfor %}
+      <details class="more-menu">
+        <summary>Menu</summary>
+        <div class="more-menu__links">{{ menu_links }}</div>
+      </details>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false" hidden>
       <svg class="theme-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg>
