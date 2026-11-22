@@ -79,7 +79,7 @@ pre code { padding: 0; background: none; }
 .home-bio { color: var(--muted); font-size: 20px; line-height: 1.75; }
 .home-bio a { color: var(--ink); }
 .home-portrait { margin: 46px 0 0; align-self: start; }
-.home-portrait img { width: 150px; height: 180px; object-fit: cover; border-radius: 3px; }
+.home-portrait img { width: 150px; height: 150px; object-fit: cover; border-radius: 50%; }
 .home-portrait figcaption { font: italic 15px/1.6 var(--serif); }
 .home-minimal__links { display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 28px; font-size: 17px; }
 .home-minimal__links a { text-decoration: none; }
@@ -263,7 +263,7 @@ div.highlighter-rouge .highlight, figure.highlight .highlight { font-size: 16px;
   .site-navigation { gap: 20px; }
   .content-shell, .article-shell { width: calc(100% - 48px); margin-top: 48px; margin-bottom: 70px; }
   .home-minimal { gap: 32px; grid-template-columns: minmax(0,1fr) 115px; }
-  .home-portrait img { width: 115px; height: 144px; }
+  .home-portrait img { width: 115px; height: 115px; }
   .home-portrait figcaption { font-size: 15px; }
   .publication-card { grid-template-columns: 170px minmax(0,1fr); gap: 22px; }
   .artworks-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -282,7 +282,7 @@ div.highlighter-rouge .highlight, figure.highlight .highlight { font-size: 16px;
   .content-shell, .article-shell { width: calc(100% - 40px); margin-top: 35px; }
   .home-minimal { display: flex; flex-direction: column-reverse; gap: 26px; padding-top: 0; }
   .home-portrait { margin: 0; display: flex; gap: 16px; align-items: center; }
-  .home-portrait img { width: 64px; height: 76px; }
+  .home-portrait img { width: 64px; height: 64px; }
   .home-portrait figcaption { margin: 0; }
   .home-minimal__intro { font-size: 1.22rem; }
   .home-minimal h1 { font-size: 3rem; }

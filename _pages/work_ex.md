@@ -3,7 +3,7 @@ layout: archive
 title: "Work Experience"
 permalink: /work_ex/
 author_profile: false
-description: "Client-facing AI/ML work across industry use cases, research prototypes, and production systems."
+description: "AI/ML work on customer use cases, research prototypes, and production systems."
 prose: true
 ---
 
@@ -29,8 +29,8 @@ prose: true
         <div class="work-details">
             <div class="work-content">
                 <ul class="achievement-list">
-                    <li>Partnering with clients across industries to translate business use cases into practical AI/ML solutions.</li>
-                    <li>Building scalable pipelines, generating synthetic data, and fine-tuning foundational models for performance, reliability, and domain adaptation.</li>
+                    <li>Building practical AI/ML solutions for customer use cases across industries.</li>
+
                 </ul>
             </div>
         </div>
