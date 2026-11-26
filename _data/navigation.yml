@@ -5,7 +5,6 @@ main:
     url: /research/
     primary: true
   - title: Experience
-    mobile_title: Work Experience
     url: /work_ex/
     primary: true
   - title: Education
