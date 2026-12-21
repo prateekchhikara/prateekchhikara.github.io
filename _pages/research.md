@@ -112,6 +112,7 @@ prose: true
     <a href="https://arxiv.org/pdf/2608.26846" target="_blank" rel="noopener noreferrer">Evaluating confidence-gated retrieval with matched trajectory replay</a>
   </div>
   <div class="pub-entry-venue">AAAI Workshop on New Frontiers in Information Retrieval · 2027</div>
+  <div class="pub-entry-authors"><span class="me">P Chhikara</span></div>
   <div class="pub-badges">
     <a class="badge badge-workshop" href="https://arxiv.org/pdf/2608.26846" target="_blank" rel="noopener noreferrer">Workshop Paper</a>
   </div>
